@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hey Sania 💖 — A Special Surprise Just for You</title>
+  <meta name="description" content="A special surprise made with love for Sania Rahaman 💕" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Nunito:wght@300;400;600;700&family=Pacifico&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Cursor Sparkle -->
+  <div id="cursor-sparkle"></div>
+
+  <!-- Floating Particles -->
+  <div id="particles-container"></div>
+
+  <!-- Music Control -->
+  <button id="music-btn" title="Toggle Music" aria-label="Toggle background music">
+    <span id="music-icon">🎵</span>
+    <span id="music-label">Play Music</span>
+  </button>
+
+  <!-- Audio Element -->
+  <audio id="bg-music" loop>
+    <source src="./love.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ===================== LANDING SECTION ===================== -->
+  <section id="landing" class="section active-section">
+    <div class="landing-content">
+      <div class="emoji-ring">💖</div>
+      <h1 class="landing-title">Hey <span class="name-highlight">Sania Rahaman</span> 💖</h1>
+      <p class="landing-sub">This is Just for You…</p>
+      <div class="typing-wrapper">
+        <span id="typing-text"></span><span class="cursor-blink">|</span>
+      </div>
+      <button id="open-surprise-btn" class="glow-btn" onclick="openSurprise()">
+        Open Your Surprise ✨
+      </button>
+    </div>
+
+    <!-- Floating hearts -->
+    <div class="float-hearts" id="float-hearts"></div>
+  </section>
+
+  <!-- ===================== MESSAGES SECTION ===================== -->
+  <section id="messages-section" class="section hidden-section">
+    <div class="section-header">
+      <h2 class="section-title">💌 Messages From the Heart</h2>
+      <p class="section-sub">Read each one slowly… they're all for you 🌸</p>
+    </div>
+
+    <div class="messages-container">
+      <div class="message-card" id="msg-card">
+        <div class="card-icon" id="msg-icon">💕</div>
+        <p class="message-text" id="msg-text"></p>
+        <div class="card-dots">
+          <span class="dot" id="dot-0"></span>
+          <span class="dot" id="dot-1"></span>
+          <span class="dot" id="dot-2"></span>
+          <span class="dot" id="dot-3"></span>
+          <span class="dot" id="dot-4"></span>
+          <span class="dot" id="dot-5"></span>
+          <span class="dot" id="dot-6"></span>
+        </div>
+      </div>
+
+      <div class="msg-nav">
+        <button class="nav-btn" id="prev-btn" onclick="prevMessage()">← Prev</button>
+        <span class="msg-counter" id="msg-counter">1 / 7</span>
+        <button class="nav-btn" id="next-btn" onclick="nextMessage()">Next →</button>
+      </div>
+
+      <button class="glow-btn secondary-btn" id="to-memory-btn" onclick="goToSection('memory-section')">
+        See Our Memories 📸
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== MEMORY SECTION ===================== -->
+  <section id="memory-section" class="section hidden-section">
+    <div class="section-header">
+      <h2 class="section-title">📸 Our Beautiful Memories</h2>
+      <p class="section-sub">Every moment with you is a treasure 🌷</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <div class="gallery-img-wrap gallery-placeholder" data-emoji="🌸">
+          <span class="placeholder-emoji">🌸</span>
+        </div>
+        <p class="gallery-caption">"The day that made us laugh forever 😂"</p>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img-wrap gallery-placeholder" data-emoji="🌙">
+          <span class="placeholder-emoji">🌙</span>
+        </div>
+        <p class="gallery-caption">"Late night talks that mean the world 🌙"</p>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img-wrap gallery-placeholder" data-emoji="☕">
+          <span class="placeholder-emoji">☕</span>
+        </div>
+        <p class="gallery-caption">"Simple moments, endless warmth ☕"</p>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img-wrap gallery-placeholder" data-emoji="💫">
+          <span class="placeholder-emoji">💫</span>
+        </div>
+        <p class="gallery-caption">"You shine brighter than any star 💫"</p>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img-wrap gallery-placeholder" data-emoji="🎀">
+          <span class="placeholder-emoji">🎀</span>
+        </div>
+        <p class="gallery-caption">"Best moments are spent with you 🎀"</p>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img-wrap gallery-placeholder" data-emoji="🌺">
+          <span class="placeholder-emoji">🌺</span>
+        </div>
+        <p class="gallery-caption">"Blooming together, always 🌺"</p>
+      </div>
+    </div>
+
+    <div class="nav-btns-row">
+      <button class="nav-btn" onclick="goToSection('messages-section')">← Back to Messages</button>
+      <button class="glow-btn" onclick="goToSection('final-section')">The Final Surprise 💌</button>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL SECTION ===================== -->
+  <section id="final-section" class="section hidden-section">
+    <div class="final-content">
+      <div class="final-emoji-burst">❤️</div>
+      <h2 class="final-title">Sania Rahaman…</h2>
+      <p class="final-message">
+        No matter what happens… you'll always be<br />
+        <em>important</em> to me. ❤️
+      </p>
+      <p class="final-sub">You are a gift to everyone who knows you 🌸</p>
+
+      <button id="one-more-btn" class="glow-btn pulse-btn" onclick="triggerFinalSurprise()">
+        One More Thing 💌
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== POPUP ===================== -->
+  <div id="popup-overlay" class="popup-overlay hidden">
+    <div class="popup-box">
+      <div class="popup-emoji">🎉💖✨</div>
+      <h3 class="popup-title">You deserve all the happiness in the world 💖</h3>
+      <p class="popup-body">
+        Stay smiling, stay glowing, stay you.<br />
+        Because the world is better with <strong>Sania</strong> in it. 🌟
+      </p>
+      <button class="glow-btn" onclick="closePopup()">Thank You! 💕</button>
+    </div>
+  </div>
+
+  <!-- ===================== CONFETTI CANVAS ===================== -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Theme Toggle -->
+  <button id="theme-btn" title="Toggle theme" aria-label="Toggle light/dark theme">🌙</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

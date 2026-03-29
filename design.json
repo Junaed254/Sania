@@ -1,0 +1,130 @@
+{
+    "project": {
+        "name": "Sania Surprise Website",
+        "type": "frontend",
+        "tech": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "purpose": "A cute, emotional surprise website for Sania Begum with messages and music"
+    },
+    "design": {
+        "theme": "feminine_soft",
+        "colors": {
+            "primary": "#ff9ecb",
+            "secondary": "#cba6f7",
+            "accent": "#ffd6e0",
+            "background_gradient": "linear-gradient(135deg, #ffd6e0, #e0c3fc)",
+            "text": "#333",
+            "white": "#ffffff"
+        },
+        "fonts": {
+            "heading": "Poppins, sans-serif",
+            "body": "Quicksand, sans-serif"
+        },
+        "effects": {
+            "glassmorphism": true,
+            "soft_shadows": true,
+            "floating_hearts": true,
+            "sparkle_cursor": true,
+            "gradient_animation": true
+        }
+    },
+    "music": {
+        "enabled": true,
+        "type": "lofi_romantic",
+        "file": "music.mp3",
+        "autoplay_on_click": true,
+        "controls": {
+            "show_toggle": true,
+            "position": "bottom-right"
+        }
+    },
+    "sections": [
+        {
+            "id": "landing",
+            "type": "hero",
+            "content": {
+                "title": "Hey Sania Begum 💖",
+                "subtitle": "This is something special... just for you",
+                "typing_text": [
+                    "I made this with a lot of love 💕",
+                    "Just to make you smile 😊",
+                    "Because you deserve it 💖"
+                ],
+                "button_text": "Open Your Surprise ✨"
+            },
+            "animation": {
+                "button_glow": true,
+                "fade_in": true
+            }
+        },
+        {
+            "id": "messages",
+            "type": "cards_slider",
+            "auto_slide": true,
+            "interval": 4000,
+            "messages": [
+                "Sania, you are one of the most special people in my life 💕",
+                "No matter what happens, I’ll always be there for you 🤍",
+                "Your smile = my instant happiness 😊",
+                "Even on your worst days, you’re still amazing 💫",
+                "You deserve all the love and happiness in the world 💖",
+                "I hope this little surprise makes your day better 😄",
+                "Out of all people… I’m really lucky to have you, Sania ❤️",
+                "You’re not just my best friend… you’re my comfort person 🫶",
+                "And honestly… life feels better with you in it 💕"
+            ],
+            "style": {
+                "card_background": "rgba(255,255,255,0.6)",
+                "blur": true,
+                "rounded": true
+            }
+        },
+        {
+            "id": "memory",
+            "type": "gallery",
+            "enabled": true,
+            "images": [
+                {
+                    "src": "img1.jpg",
+                    "caption": "Cute memories 💖"
+                },
+                {
+                    "src": "img2.jpg",
+                    "caption": "Moments that matter 💫"
+                }
+            ],
+            "hover_effect": "zoom_soft"
+        },
+        {
+            "id": "final",
+            "type": "surprise",
+            "content": {
+                "main_text": "Sania Begum, no matter what happens… you’ll always be important to me ❤️",
+                "button_text": "One More Thing 💌",
+                "popup_message": "You deserve all the happiness in the world 💖"
+            },
+            "effects": {
+                "confetti": true,
+                "hearts_explosion": true
+            }
+        }
+    ],
+    "animations": {
+        "page_transition": "fade",
+        "scroll_smooth": true,
+        "hover_scale": true
+    },
+    "extras": {
+        "theme_toggle": false,
+        "responsive": true,
+        "mobile_first": true
+    },
+    "file_structure": {
+        "index.html": "Main structure",
+        "style.css": "All styling and animations",
+        "script.js": "Interactions, music control, animations"
+    }
+}
